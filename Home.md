@@ -2,6 +2,7 @@ Welcome to the Complete PCI/GPU Passthrough Setup for Hades Canyon NUC8i7HVK Own
 
 [![2:09:08 Complete PCI/GPU Passthrough Setup for Hades Canyon NUC8i7HVK Owners](http://img.youtube.com/vi/gIE9zBtpJw0/0.jpg)](http://www.youtube.com/watch?v=gIE9zBtpJw0 "2:09:08 Complete PCI/GPU Passthrough Setup for Hades Canyon NUC8i7HVK Owners ")
 
+
 # Disclaimer:
 ##### 
 This guide is a GUI free guide, console only tutorial. (The reason for that is I got bored of constantly having to boot into GUI mode to use Virt-Manager during initial configurations)
