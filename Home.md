@@ -1,4 +1,4 @@
-Welcome to the Complete PCI/GPU Passthrough Setup for Hades Canyon NUC8i7HVK Owners wiki!
+Welcome to the Complete PCI/GPU Passthrough Setup for Hades Canyon NUC8i7HVK Owners Guide
 
 [![2:09:08 Complete PCI/GPU Passthrough Setup for Hades Canyon NUC8i7HVK Owners](http://img.youtube.com/vi/gIE9zBtpJw0/0.jpg)](http://www.youtube.com/watch?v=gIE9zBtpJw0 "2:09:08 Complete PCI/GPU Passthrough Setup for Hades Canyon NUC8i7HVK Owners ")
 
